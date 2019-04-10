@@ -15,7 +15,7 @@ Welcome to the test wiki!
 
 ## Wiring diagram
 
-#software design
+# software design
 
 ## Required package
 
