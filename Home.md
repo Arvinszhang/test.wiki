@@ -13,7 +13,7 @@ Welcome to the test wiki!(还是太像readme了，需要改版）
 
 ## PCB design
 
-## Wiring diagram
+## Schematic diagram
 
 # software design
 
