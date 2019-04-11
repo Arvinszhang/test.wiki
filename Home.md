@@ -24,7 +24,7 @@ Welcome to the test wiki!(还是太像readme了，需要改版）
 		<em>图片示例2</em>
 	</p>
 </p>
-
+<img width="150" height="150" src="https://github.com/Arvinszhang/test/blob/master/Images/Step%20motor%20wiring%20table.png"/>
 
 # software design
 
